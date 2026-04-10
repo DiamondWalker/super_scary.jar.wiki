@@ -6,3 +6,4 @@ Welcome to the super_scary.jar wiki!
 * [Random Events](https://github.com/DiamondWalker/super_scary.jar/wiki/Random-Events)
 * Special Events
 * Dimensions
+* Vanilla Changes
