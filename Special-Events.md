@@ -8,6 +8,7 @@ Unlike random events, they do not have specific names. The names used on this pa
 * Sleep Scare
 * Jukebox Event
 * Visage Spawn
+* c0rrup1e3_en1i1y Remembers
 
 # Relog Events
 Relog events are a special type of events that only occur when the player has just logged into a world:
