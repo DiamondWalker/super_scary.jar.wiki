@@ -9,3 +9,4 @@ Welcome to the super_scary.jar wiki!
 * Vanilla Changes
 * ultra_scary mode
 * Version History
+* Mod Incompatibilities
