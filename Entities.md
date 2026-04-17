@@ -28,4 +28,4 @@ Entities in super_scary.jar are split into several categories:
 
 # Unimplemented entities
 ### These are entities that exist in the mod files, but are are not currently available during regular survival play
-* The Taker
+* [The Taker](https://github.com/DiamondWalker/super_scary.jar/wiki/The-Taker)
