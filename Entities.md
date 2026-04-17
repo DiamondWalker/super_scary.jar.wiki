@@ -24,7 +24,7 @@ Entities in super_scary.jar are split into several categories:
 
 # Misc entities
 ### These are unusual entities that, for one reason or another, don't fit into any of the other categories
-* Inventory Bug
+* [Inventory Bug](https://github.com/DiamondWalker/super_scary.jar/wiki/Inventory-Bug)
 
 # Unimplemented entities
 ### These are entities that exist in the mod files, but are are not currently available during regular survival play
