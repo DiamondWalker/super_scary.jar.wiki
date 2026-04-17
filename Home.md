@@ -2,7 +2,7 @@ Welcome to the super_scary.jar wiki!
 
 ## Content
 * [Entities](https://github.com/DiamondWalker/super_scary.jar/wiki/Entities)
-* [Items & Blocks](https://github.com/DiamondWalker/super_scary.jar/wiki/Items)
+* [Items & Blocks](https://github.com/DiamondWalker/super_scary.jar/wiki/Items-&-Blocks)
 * [Random Events](https://github.com/DiamondWalker/super_scary.jar/wiki/Random-Events)
 * [Special Events](https://github.com/DiamondWalker/super_scary.jar/wiki/Special-Events)
 * Dimensions
