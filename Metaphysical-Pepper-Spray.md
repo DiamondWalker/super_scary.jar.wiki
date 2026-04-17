@@ -1,0 +1,1 @@
+<img width="400" height="400" alt="Metaphysical Pepper Spray" src="https://github.com/user-attachments/assets/b5dca43c-5e56-46b1-b7ea-9a6b886e8b7d" />
