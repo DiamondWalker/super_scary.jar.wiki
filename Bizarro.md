@@ -6,7 +6,7 @@ Bizarro spawns as part of the [Bizarro Spawn](https://github.com/DiamondWalker/s
 
 The Bizarro Spawn event will override all other relog events.
 # Behavior
-Bizarro will simply stand still and stare at the nearest player. After anywhere between 10 and 30 ticks, it will despawn and send a player leave message in the chat.
+Bizarro will stand still and stare at the nearest player. After anywhere between 10 and 30 ticks, it will despawn and send a player leave message in the chat.
 
 # Notes
 1. Bizarro also interacts with the player via the [Bizarro Leave Message](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro-Leave-Message) event and one of the sign messages. However, it is not physically present for these events.
