@@ -10,4 +10,4 @@ A sign will be placed directly in front of the player. This sign will contain on
 This event increases the world's bizarroEncounters counter only if the first message was selected.
 
 # Notes
-1. This is the same name used by Bizarro when mimicking this player.
+1. This is the same name used by [Bizarro](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro) when mimicking this player.
