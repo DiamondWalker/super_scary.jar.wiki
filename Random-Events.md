@@ -39,3 +39,4 @@ Random events are split into different rarity groups. Whenever it is time for a 
 ### The extra rare category will be selected 1% of the time
 * party
 * snore
+* player_killer
