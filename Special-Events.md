@@ -15,4 +15,4 @@ Relog events are a special type of events that have a chance to occur when the p
 
 * [Bizarro Leave Message](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro-Leave-Message)
 * [Bizarro Spawn](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro-Spawn)
-* Sign
+* [Relog Sign](https://github.com/DiamondWalker/super_scary.jar/wiki/Relog-Sign)
