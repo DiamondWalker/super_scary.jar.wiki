@@ -1,4 +1,4 @@
-The Bizarro Spawn event is one of the [relog events](https://github.com/DiamondWalker/super_scary.jar/wiki/Special-Events#Relog-Events). It has a 1 in 8 chance of occurring, but only if the world's bizarroEncounters value is equal to or greater than 3. It overrides all other relog events, preventing them from happening at the same time.
+The bizarro spawn event is one of the [relog events](https://github.com/DiamondWalker/super_scary.jar/wiki/Special-Events#Relog-Events). It has a 1 in 8 chance of occurring, but only if the world's bizarroEncounters value is equal to or greater than 3. It overrides all other relog events, preventing them from happening at the same time.
 
 The event will cause [Bizarro](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro) to spawn directly in front of the player.
 
