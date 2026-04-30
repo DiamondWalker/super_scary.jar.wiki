@@ -12,6 +12,6 @@ Bizarro will simply stand still and stare at the nearest player. After anywhere 
 1. Bizarro also interacts with the player via the [Bizarro Leave Message](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro-Leave-Message) event and one of the sign messages. However, it is not physically present for these events.
 
 # Trivia
-* The flipped rendering is implemented by momentarily switching the entity's name to "Dinnerbone" before it is rendered, and then switching it back. This tricks the game into triggering the [vanilla easter egg that renders mobs upside-down](https://minecraft.wiki/w/Easter_eggs#Upside-down_mobs).
+* The flipped rendering is implemented by momentarily switching the entity's name to "Dinnerbone" before it is rendered, and then immediately switching it back. This tricks the game into triggering the [vanilla easter egg that renders mobs upside-down](https://minecraft.wiki/w/Easter_eggs#Upside-down_mobs).
 * The code for Bizarro refers to him as "Bizarro Dude".
 * The concept for Bizarro came from a [conversation](https://imgur.com/a/dmf1aRq) on the Discord server for YouTuber Drapie.
