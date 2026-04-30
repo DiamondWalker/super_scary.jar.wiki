@@ -2,7 +2,7 @@
 
 Bizarro acts as an inverted version of the player character. "Bizarro" is only a nickname, as the entity does not have a true name or appearance. Instead, its name is displayed as the player's spelled backwards, and it renders as an upside-down version of the player character.
 # Spawning
-Bizarro spawns as part of the [Bizarro Spawn](https://github.com/DiamondWalker/super_scary.jar/wiki/Special-Events#Relog-Events) relog event<sup>[1](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro/Notes)</sup> and will appear directly in front of the player who joined the game.
+Bizarro spawns as part of the [Bizarro Spawn](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro-Spawn) relog event<sup>[1](https://github.com/DiamondWalker/super_scary.jar/wiki/Bizarro/Notes)</sup> and will appear directly in front of the player who joined the game.
 
 The Bizarro Spawn event will override all other relog events.
 # Behavior
