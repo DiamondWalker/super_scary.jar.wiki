@@ -11,5 +11,5 @@ The Bizarro spawn event will override all other relog events<sup>_also mention t
 Bizarro will simply stand still and stare at the nearest player. After anywhere between 10 and 30 ticks, it will despawn and send a player leave message in the chat.
 
 # Trivia
-* the flipped rendering is implemented by momentarily switching the entity's name to "Dinnerbone" before it is rendered, and then switching it back. This triggers the [vanilla easter egg that renders mobs upside-down](https://minecraft.wiki/w/Easter_eggs#Upside-down_mobs).
-* the concept for Bizarro came from a [conversation](https://imgur.com/a/dmf1aRq) on the Discord server for YouTuber Drapie.
+* The flipped rendering is implemented by momentarily switching the entity's name to "Dinnerbone" before it is rendered, and then switching it back. This triggers the [vanilla easter egg that renders mobs upside-down](https://minecraft.wiki/w/Easter_eggs#Upside-down_mobs).
+* The concept for Bizarro came from a [conversation](https://imgur.com/a/dmf1aRq) on the Discord server for YouTuber Drapie.
