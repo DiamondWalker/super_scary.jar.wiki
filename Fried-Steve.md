@@ -2,7 +2,7 @@
 
 Fried Steve is a hostile entity that periodically assaults the player. Fried Steve's name is never shown in-game, as it will always be displayed as a string of 4 to 10 obfuscated characters.
 
-An attack by Fried Steve can only be survived if the player uses [Metaphysical Pepper Spray](https://github.com/DiamondWalker/super_scary.jar/wiki/Metaphysical-Pepper-Spray).
+Fried Steve is fully immune to damage. An attack by him can only be survived if the player uses [Metaphysical Pepper Spray](https://github.com/DiamondWalker/super_scary.jar/wiki/Metaphysical-Pepper-Spray).
 # Spawning
 Fried Steve spawns at the end of his dedicated event. He will spawn directly in front of a random player in the game.
 # Behavior
@@ -12,7 +12,7 @@ Fried Steve has multiple AI states. He initially spawns in his darkness state.
 This state will start with the sound of a light switch being flipped and will make the player's screen turn black. The player will be fully immobilized during this state. After 10 ticks, Fried Steve will start playing an audio buildup, and after being in the darkness state for 50 ticks<sup>[1](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>, Fried Steve will automatically switch to the jumpscare state.
 
 ### Jumpscare
-During the jumpscare state, the audio that started in the darkness state will continue and the player will still be unable to move. A red shader and throbbing effect will applied on the screen, and the camera will be locked on Fried Steve. During this state, the following messages will repeatedly be displayed on the player's screen:
+The audio that started in the darkness state will continue and the player will still be unable to move. A red shader and throbbing effect will applied on the screen, and the camera will be locked on Fried Steve. During this state, the following messages will repeatedly be displayed on the player's screen:
 
 * Nowhere to run
 * Your time is up
@@ -26,19 +26,45 @@ During the jumpscare state, the audio that started in the darkness state will co
 Once Fried Steve has been in this state for 50 ticks, the affected player will instantly die. Fried Steve will then despawn after 20 more ticks. However, if the player uses the Metaphysical Pepper Spray at any point during the jumpscare state, the jumpscare state will be interrupted and Fried Steve will switch to his sprayed state, preventing the unavoidable death at the end of the jumpscare.
 
 ### Sprayed
+Fried Steve will raise his arms and begin rubbing his eyes. The following messages will be displayed sequentially on the player's screen:
 
+* AAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHHHHHHHH
+* MY EYESSS!!!!!!
+* You bastard!
+* I'LL KILL YOU!!!
+
+After being in this state for 170 ticks, Fried Steve will switch to his chasing state.
 
 
 ### Chasing
+Fried Steve will begin running after the player. He is able to run up 1-block tall ledges. If he manages to catch his target, he will switch to the caught state. When he has been chasing the player for a total of 410 ticks, he will say the following things via chat messages:
 
+* Where do you plan on going, {player nickname}<sup>[2](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>?!
+* There's no place on earth where I won't find you!
+* No matter what you do, you're dying {today/tonight}<sup>[3](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>.
+* So stop being a coward and GET BACK HERE!!!
+
+For the duration of this AI state, entire world will appear to be lit with an orange hue, a GUI overlay indicating Fried Steve's distance from the player will be displayed at the top of the screen, and Fried Steve's chase theme will play.
 
 
 ### Caught
-
+This state is functionally identical to the jumpscare state, except without the noise and throbbing effect. Fried Steve will not be vulnerable to the pepper spray this time, and it will only take him 20 ticks to kill the player.
 
 
 # Notes
 1. The 40 ticks between the beginning of the audio and the state change is roughly equal to the duration of the sound effect's buildup.
+
+2. An attempt at using the syntax of the player's username to predict what other people may call them. The exact way the algorithm operates is a follows:
+* Split the username into a list of words, which are defined as any sequence of subsequent letters. A capital letter following a lowercase letter denotes a new word (e.g. "xX_A2016ExampleName_Xx" will be separated into "xX", "A", "Example", "Name", and "Xx).
+* Filter out words shorter than 4 characters ("xX", "A", and "Xx" will be filtered out).
+* If the remaining list of words is not empty, return the first one. Otherwise, continue to the next step.
+* Filter out non-alphabetic characters from the beginning and end of the username (e.g. "2016ExampleName_" becomes "ExampleName")
+* Return the remaining name if it is longer than 3 characters. Otherwise, simply return the original username.
+
+3. Depends on the in-game time of day.
+
+
+
 
 # Trivia
 
