@@ -39,10 +39,18 @@ After being in this state for 170 ticks, Fried Steve will switch to his chasing 
 ### Chasing
 Fried Steve will begin running after the player. He is able to run up 1-block tall ledges. If he manages to catch his target, he will switch to the caught state. When he has been chasing the player for a total of 410 ticks, he will say the following things via chat messages:
 
-* Where do you plan on going, {player nickname}<sup>[2](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>?!
-* There's no place on earth where I won't find you!
-* No matter what you do, you're dying {today/tonight}<sup>[3](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>.
-* So stop being a coward and GET BACK HERE!!!
+After being in the chasing state for 1400 ticks, Fried Steve will begin to gradually slow down before disappearing into a burst of flame particles 1600 ticks into the chase.
+
+During the chase, Fried Steve will send the following sequence of messages via chat:
+* Where do you plan on going, {player nickname}<sup>[2](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>?! (after 410 ticks)
+* There's no place on earth where I won't find you! (after 510 ticks)
+* No matter what you do, you're dying {today/tonight}<sup>[3](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>. (after 610 ticks)
+* So stop being a coward and GET BACK HERE!!! (after 710 ticks)
+* You're just... you're just making things worse for yourself... (after 1200 ticks)
+* ...when I get you, I'm gonna... (after 1300 ticks)
+* ...i'm gonna... (after 1400 ticks)
+* ...i... (after 1500 ticks)
+* ...damn it... (when despawning)
 
 For the duration of this AI state, entire world will appear to be lit with an orange hue, a GUI overlay indicating Fried Steve's distance from the player will be displayed at the top of the screen, and Fried Steve's chase theme will play.
 
