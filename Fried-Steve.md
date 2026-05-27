@@ -41,6 +41,14 @@ Fried Steve will begin running after the player. He is able to run up 1-block ta
 
 After being in the chasing state for 1400 ticks, Fried Steve will begin to gradually slow down before disappearing into a burst of flame particles 1600 ticks into the chase.
 
+If at any point during the chase Fried Steve finds himself unable to pathfind to his target, he will spawn a pillar of fire particles at their location. He will then teleport to the particles after 20 ticks.
+
+If the player attempts to trap Fried Steve by tricking him into boarding a vehicle (e.g. a boat), he will instead launch the vehicle at the player and send the following message in chat:
+
+* GET THAT GODDAMN {BOAT/CART/other vehicle name} OUT OF THE WAY!"
+
+The flung vehicle will create a massive explosion upon impact, likely killing the player instantly.
+
 During the chase, Fried Steve will send the following sequence of messages via chat:
 * Where do you plan on going, {player nickname}<sup>[2](https://github.com/DiamondWalker/super_scary.jar/wiki/Fried-Steve/Notes)</sup>?! (after 410 ticks)
 * There's no place on earth where I won't find you! (after 510 ticks)
