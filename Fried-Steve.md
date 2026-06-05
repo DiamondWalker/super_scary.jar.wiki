@@ -83,4 +83,18 @@ This state is functionally identical to the jumpscare state, except without the 
 
 
 # Trivia
+* Fried Steve was originally going to be part of the initial release of the mod, but was postponed until the 0.1 update.
 
+* The concept for Fried Steve started as a parody of the Error Code -1 jumpscare from no_moon.jar. His jumpscare phase still resembles the Error Code -1 juumpscare.
+
+* The pepper spray mechanic was inspired by the From The Caves mod, where the entity is repelled using the Wooden Cross item.
+
+* The GUI overlay that appears during Fried Steve's chase sequence is inspired by [the final boss of the Spider-Man (2000) game](https://www.youtube.com/watch?v=0-GdzJMX9Ns).
+
+* Fried Steve changed names several times during the concept phase. Other names included "The Broiled One" and "Deep-fried Steve".
+
+* Despite being a minor character, Fried Steve's face is the mod icon.
+
+* There was originally planned to be a custom death message when the player died to Fried Steve. In the message, the kill method would have been obfuscated similar to Fried Steve's name. This was scrapped because the message's wording could be misinterpreted as something suggestive.
+
+* Fried Steve's dialog was meant to change depending on how many times you have completed the chase sequence, but this feature has been postponed due to the extra intro text needing custom GUI rendering in order to fit on the screen.
