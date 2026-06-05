@@ -37,7 +37,7 @@ After being in this state for 170 ticks, Fried Steve will switch to his chasing 
 
 
 ### Chasing
-Fried Steve will begin running after the player. He is able to run up 1-block tall ledges. If he manages to catch his target, he will switch to the caught state. If he is unable to find a player to chase, he will immediately despawn. When he has been chasing the player for a total of 410 ticks, he will say the following things via chat messages:
+Fried Steve will begin running after the player. He is able to run up 1-block tall ledges. If he manages to catch his target, he will switch to the caught state. If he is unable to find a player to chase, he will immediately despawn.
 
 After being in the chasing state for 1400 ticks, Fried Steve will begin to gradually slow down before disappearing into a burst of flame particles 1600 ticks into the chase.
 
