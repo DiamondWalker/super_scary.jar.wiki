@@ -83,6 +83,10 @@ This state is functionally identical to the jumpscare state, except without the 
 
 
 # Trivia
+* The track that plays during Fried Steve's chase sequence is [Spicy Nacho](https://www.youtube.com/watch?v=8-d2BpA0JFU&list=RD8-d2BpA0JFU&start_radio=1).
+
+* Fried Steve's chase theme is named after a Doritos flavor.
+
 * Fried Steve was originally going to be part of the initial release of the mod, but was postponed until the 0.1 update.
 
 * The concept for Fried Steve started as a parody of the Error Code -1 jumpscare from no_moon.jar. His jumpscare phase still resembles the Error Code -1 juumpscare.
