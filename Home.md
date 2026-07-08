@@ -1,4 +1,4 @@
-Welcome to the super_scary.jar wiki!
+Welcome to the super_scary.jar wiki
 
 ## Content
 * [Entities](https://github.com/DiamondWalker/super_scary.jar/wiki/Entities)
