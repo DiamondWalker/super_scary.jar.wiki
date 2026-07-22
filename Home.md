@@ -1,5 +1,7 @@
 Welcome to the super_scary.jar wiki!
 
+Editing help is very much appreciated. Look at the [Wiki Editing Guide](https://github.com/DiamondWalker/super_scary.jar/wiki/Wiki-Editing-Guide) to get started!
+
 ## Content
 * [Entities](https://github.com/DiamondWalker/super_scary.jar/wiki/Entities)
 * [Items & Blocks](https://github.com/DiamondWalker/super_scary.jar/wiki/Items-&-Blocks)
