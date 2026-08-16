@@ -3,5 +3,5 @@
 
 <ul style="padding-left:15px; margin-top:4px;">
           <li> this entity will sometimes spawn in from broken blocks as an item and when in inventory it douplicates them selfs quickly filling up your inventory. </li>
-          <li> can be countered by just trowing out of your inventory fast.</li>
+          <li> can be countered by just trowing them out of your inventory fast.</li>
         </ul>
