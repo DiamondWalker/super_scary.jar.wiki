@@ -1,24 +1,27 @@
 <img width="600" height="600" alt="Watchtower" src="https://github.com/user-attachments/assets/617d7a36-48a3-431e-a547-d13777cf4f7d" />
 
-The Watchtower is a hostile mob entity. It appears as a black cloud with a single blinking eye atop a tall, thin black tower. 
+The Watchtower is a hostile mob entity. It appears as a black cloud with a single blinking eye atop a tall, thin black tower approx. 38 blocks tall. 
 
 # Spawning
 The Watchtower has a 1/18000 chance per tick of spawning at night. It will spawn 60-100 blocks away from a random player in the Overworld. There are no indicators for a Watchtower spawning. 
 
 # Behaviour
-When the Watchtower comes into view of a player, it will drag their camera to look at it directly, causing them to take damage until they die. This can be stopped by the player obstructing their view of the Watchtower (e.g. walking behind a wall), or wearing a carved pumpkin. 
+The Watchtower does not move, and will idly blink when not actively affecting any players. When it comes into view of a player, it will drag their camera to look at its eye directly, causing them to take 2 damage every 15 ticks until they die. 
+> [player] had a killer headache
 
-The Watchtower can be stunned by attacking its eye.
+A player can stop taking damage by obstructing their view of the Watchtower (e.g. walking behind a wall), or wearing a carved pumpkin.  The Watchtower can be stunned by attacking its eye, causing it to wince for the amount of damage * 10 ticks. 
 
-When the night ends, all Watchtowers despawn.
+When the night ends, all Watchtower clouds despawn. Any pillars remain until players look away.
 
 # Notes
 1. Looking at a Watchtower through glass does not cause a player to take damage.
 2. Multiple Watchtowers can spawn at the same time.
+3. The Watchtower's damage bypasses armour, but not protection enchantments.
 
 # Trivia
 * The Watchtower was created as a counter to players making their own watchtowers to look out for horror entities. 
 * The Watchtower was initially named "Eyestalk" before [charlotte renamed them]
+* The Watchtower's cloud is procedurally animated.
 * Some unused mechanics and animations for the Watchtower are:
   * An idle "searching" animation that would have played in place of the current blinking one.
   * An "eyeroll" animation which would have played if a player tried attacking the Watchtower.
