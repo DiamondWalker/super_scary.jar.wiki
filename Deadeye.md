@@ -3,7 +3,7 @@
 Deadeye is a hostile mob entity. It appears as a darker, desaturated Steve model with hollowed out and bleeding eyes.
 
 # Spawning
-Deadeye has a 1/24000 chance of spawning at any time in the day. It will spawn 70-100 blocks away from a random player in the overworld. There are no indicators for Deadeye spawning. 
+Deadeye has a 1/24000 chance per tick of spawning at any time in the day. It will spawn 70-100 blocks away from a random player in the overworld. There are no indicators for Deadeye spawning. 
 
 # Behaviour
 Deadeye will wander the world passively until finding a player. When it does, it will begin slowly walking towards the player. It can open doors and trapdoors and pathfind up ladders, and will use cobblestone to bridge over water if needed. 
@@ -12,7 +12,7 @@ Once within range Deadeye will pull out a gun and begin shooting the player, dea
 
 # Notes
 1. Deadeye can be trapped in a boat like other hostile mobs, preventing it from attacking nearby players.
-2. Currently, Deadeye is unable to pathfind through gates. 
+2. Currently, Deadeye is unable to open gates. 
 
 # Trivia
 1. Deadeye's design was inspired by the entity from Inside the System
