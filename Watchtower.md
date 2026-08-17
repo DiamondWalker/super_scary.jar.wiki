@@ -6,7 +6,7 @@ The Watchtower is a hostile mob entity. It appears as a black cloud with a singl
 The Watchtower has a 1/18000 chance per tick of spawning at night. It will spawn 60-100 blocks away from a random player in the Overworld. There are no indicators for a Watchtower spawning. 
 
 # Behaviour
-The Watchtower does not move, and will idly blink when not actively affecting any players. When it comes into view of a player, it will drag their camera to look at its eye directly, causing them to take 2 damage every 15 ticks until they die. 
+The Watchtower does not move, and will idly blink when not actively affecting any players. When it comes into view of a player, it will drag their camera to look at its eye directly, causing them to take 2 damage every 15 ticks until they die. Player deaths are announced with a custom death message:
 > [player] had a killer headache
 
 A player can stop taking damage by obstructing their view of the Watchtower (e.g. walking behind a wall), or wearing a carved pumpkin.  The Watchtower can be stunned by attacking its eye, causing it to wince for the amount of damage * 10 ticks. 
