@@ -6,10 +6,12 @@ Deadeye is a hostile mob entity. It appears as a darker, desaturated Steve model
 Deadeye has a 1/24000 chance per tick of spawning at any time in the day. It will spawn 70-100 blocks away from a random player in the overworld. There are no indicators for Deadeye spawning. 
 
 # Behaviour
-Deadeye will wander the world passively until finding a player. When it does, it will begin slowly walking towards the player. It can open doors and trapdoors and pathfind up ladders, and will use cobblestone to bridge over water if needed. 
+Upon spawning, Deadeye locks onto the nearest player and begins slowly walking towards them. It can open doors and trapdoors and pathfind up ladders, and will use cobblestone to bridge over water if needed. 
 
 Once within range Deadeye will pull out a gun and begin shooting the player, dealing 12 damage (6 hearts) with no armour. It can fire 6 shots before needing to reload. Player deaths are announced with a custom death message:
 > [player] was shot to death
+
+If no nearby players are found, Deadeye will despawn.
 
 # Notes
 1. Deadeye can be trapped in a boat like other hostile mobs, preventing it from attacking nearby players.
