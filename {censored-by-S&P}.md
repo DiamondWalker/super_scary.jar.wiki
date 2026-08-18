@@ -12,4 +12,5 @@ Upon spawning, {censored by S&P} will begin rapidly approaching the nearest play
 1. {censored by S&P} cannot fit in spaces under 3 1/2 blocks tall.
 
 # Trivia
-* 
+* {censored by S&P} is a parody of Nothingiswatching from the Broken Script.
+* The name {censored by S&P} comes from a [joke](https://www.reddit.com/r/gravityfalls/comments/vesovn/not_sp_approved_has_been_approved_by_sp/) stemming from the production of Gravity falls. 
