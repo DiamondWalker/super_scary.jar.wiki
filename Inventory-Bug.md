@@ -1,7 +1,14 @@
 <img width="200" height="200" alt="Inventory Bug" src="https://github.com/user-attachments/assets/7dbc838e-2632-4021-845c-361cc4ce70b8" />
 
+Inventory bugs are item-based entities. They appear as round, green bugs with two lighter stripes going down their backs
 
-<ul style="padding-left:15px; margin-top:4px;">
-          <li> This entity will sometimes spawn in from broken blocks as an item, and when in inventory, it duplicates itself quickly, filling up your inventory. </li>
-          <li>Can be countered by just throwing them out of your inventory fast.</li>
-        </ul>
+# Spawning
+There is a 1/125 chance for an inventory bug to drop when mining stone or deepslate blocks. 
+
+# Behaviour
+When at least one inventory bug is present in a player's inventory, a new one will will be added to a random empty slot in their inventory. 
+
+# Notes
+1. Inventory bugs are not stackable.
+
+# Trivia
