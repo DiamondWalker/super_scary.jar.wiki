@@ -6,7 +6,14 @@ Construct is a hostile mob entity. It appears as a bright red player model.
 Construct has a 1/8000 chance per tick of spawning at night. It will spawn 40-80 blocks away from a random player in the Overworld. There are no indicators for Construct spawning. 
 
 # Behaviour
+Construct will walk around passively until it's approached. Once a player comes into a 11 block radius of it, Construct will anger, causing the player's screen to shake and flash red. It will rapidly approach and attack the player. It can move through and across bodies of water at high speeds.
+
+Construct will despawn after being in its angered state for 10 seconds, or when dealing a would-be lethal blow to a player. Said player will left alive at 1hp.
 
 # Notes
+1. Construct cannot crouch, and therefore cannot fit under spaces 1 1/2 blocks high.
+2. If a player somehow manages to break line of sight with Construct, it will de-aggro.
+3. Construct cannot open doors or gates.
+4. Construct can be trapped in a boat.
 
 # Trivia
