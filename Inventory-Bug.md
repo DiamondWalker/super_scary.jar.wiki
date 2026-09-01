@@ -10,5 +10,6 @@ When at least one inventory bug is present in a player's inventory, a new one wi
 
 # Notes
 1. Inventory bugs are not stackable.
+2. Inventory bugs do not spread when placed in containters.
 
 # Trivia
