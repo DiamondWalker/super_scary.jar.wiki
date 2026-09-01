@@ -21,6 +21,7 @@ When the night ends, all Watchtower clouds despawn. Any pillars remain until pla
 
 # Trivia
 * The Watchtower was created as a counter to players making their own watchtowers to look out for horror entities. 
+* The Watchtower's design was inspired by the Eye of Sauron from Lord of the Rings.
 * The Watchtower was initially named "Eyestalk" before the current name was [suggested](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/Screenshot%202026-08-17%20030735.png) by Discord user rocketaaaaaa
 * The Watchtower's cloud is procedurally animated.
 * Some unused mechanics and animations for the Watchtower are:
@@ -30,4 +31,5 @@ When the night ends, all Watchtower clouds despawn. Any pillars remain until pla
   * A [flickering animation](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/DeathEye.gif) that would have played after the eyeroll
     * During this, the Watchtower would continuously deal the player damage until they died, even if they went behind cover.
 * The carved pumpkin mechanic was inspired by a [comment](https://youtu.be/0uxUZ8iXA5Q?t=544) made by youtuber notpieter.
+
 
