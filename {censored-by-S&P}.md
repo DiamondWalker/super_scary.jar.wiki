@@ -24,5 +24,6 @@ Upon spawning, {censored by S&P} will lock onto and begin rapidly approaching th
 
 
 # Trivia
-* {censored by S&P} is a parody of Nothingiswatching from the Broken Script.
-* The name {censored by S&P} comes from a [joke](https://www.reddit.com/r/gravityfalls/comments/vesovn/not_sp_approved_has_been_approved_by_sp/) stemming from the production of Gravity falls. 
+* {censored by S&P} is a parody of Nothingiswatching from The Broken Script.
+* The name {censored by S&P} comes from a [joke](https://www.reddit.com/r/gravityfalls/comments/vesovn/not_sp_approved_has_been_approved_by_sp/) stemming from the production of Gravity falls.
+  * S&P stands for [Standards and Practices](https://en.wikipedia.org/wiki/Broadcast_Standards_and_Practices), the department at television networks that is responsible for ensuring programs aired by the network contain no immoral, illegal, or otherwise inappropriate content.
