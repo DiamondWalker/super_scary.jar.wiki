@@ -14,5 +14,5 @@ When at least one inventory bug is present in a player's inventory, a new one wi
 
 # Trivia
 * The Inventory Bug was the first feature added to the mod and the idea predates all modern horror mods.
-* It was created in response to recurring complaints about inventory bloat in Minecraft and is referenced on super_scary.jar's homepage as "a fix for Minecraft's infamous "inventory issue"".
+* It was created in response to recurring complaints about inventory bloat in Minecraft and is referenced on super_scary.jar's homepage as "a fix for Minecraft's infamous 'inventory issue'".
 * The mechanic where it drops from mining stone was inspired by the removed [Foraging skill](https://adventofascension.fandom.com/wiki/Removed_features/Foraging) from the Advent of Ascension mod, where mining stone had a rare chance to drop various loot items.
