@@ -20,7 +20,7 @@ When the night ends, the Watchtower becomes inactive and its cloud dissipates, l
 4. The Watchtower's damage bypasses armour, but not protection enchantments.
 
 # Trivia
-* The Watchtower was created as a counter to players making their own watchtowers to look out for horror entities. 
+* The Watchtower was created as a counter to players making watchtower bases to avoid horror entities.
 * The Watchtower's design was inspired by the Eye of Sauron from Lord of the Rings.
 * The Watchtower was initially named "Eyestalk" before the current name was [suggested](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/Screenshot%202026-08-17%20030735.png) by Discord user rocketaaaaaa.
 * The Watchtower's cloud is procedurally animated.
