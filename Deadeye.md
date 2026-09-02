@@ -18,6 +18,6 @@ If no nearby players are found, Deadeye will despawn.
 2. Currently, Deadeye is unable to open gates. 
 
 # Trivia
-* Deadeye's design was inspired by the entity from Inside the System
-* Deadeye's behaviour is based off entities from wonderland.jar (especially its bridging mechanic)
-* Deadeye's concept is a parody of the horror mods + gun trend
+* Deadeye's design was inspired by the entity from Inside the System.
+* Deadeye's behaviour is based off entities from wonderland.jar (especially its bridging mechanic).
+* Deadeye's concept is a parody of the trend of installing horror mods and gun mods together.
