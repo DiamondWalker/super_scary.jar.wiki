@@ -6,7 +6,7 @@ Constructs are hostile mob entities. They appear as bright red player models.
 A Construct has a 1/8000 chance per tick of spawning at night. It will spawn 40-80 blocks away from a random player in the Overworld. There are no indicators for a Construct spawning. 
 
 # Behaviour
-Constructs walk around passively until approached. Once a player comes into a 11 block radius of it, the Construct will anger, causing the player's screen to shake and flash red. It will rapidly approach and attack the player, and can move across bodies of water at high speeds.
+Constructs walk around passively until approached. Once a player comes into a 15 block radius of it, the Construct will anger, causing the player's screen to shake and flash red. It will rapidly approach and attack the player, and can move across bodies of water at high speeds.
 
 A Construct will despawn after being in its angered state for 10 seconds, or when dealing a would-be lethal blow to a player. Said player will left alive at 1hp.
 
