@@ -15,20 +15,20 @@ When the night ends, the Watchtower becomes inactive and its cloud dissipates, l
 
 # Notes
 1. Looking at a Watchtower through glass does not cause a player to take damage.
-2. The Watchtower's eye and pillar have [two separate hitboxes](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/Screenshot%202026-08-17%20133444.png). The eye's hitbox must be hit in order to stun it.
+2. The Watchtower's eye and pillar have [two separate hitboxes](https://imgur.com/a/2bSwCuj). The eye's hitbox must be hit in order to stun it.
 3. Multiple Watchtowers can spawn at the same time.
 4. The Watchtower's damage bypasses armour, but not protection enchantments.
 
 # Trivia
 * The Watchtower was created as a counter to players making watchtower bases to avoid horror entities.
 * The Watchtower's design was inspired by the Eye of Sauron from Lord of the Rings.
-* The Watchtower was initially named "Eyestalk" before the current name was [suggested](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/Screenshot%202026-08-17%20030735.png) by Discord user rocketaaaaaa.
+* The Watchtower was initially named "Eyestalk" before the current name was [suggested](https://imgur.com/a/ZghN7gj) by Discord user rocketaaaaaa.
 * The Watchtower's cloud is procedurally animated.
 * Some unused mechanics and animations for the Watchtower are:
-  * An idle ["searching"](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/where.gif) animation that would have had a random chance to play in place of the current blinking one.
-  * An ["eyeroll"](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/eyeroll.gif) animation which would have played if a player tried attacking the Watchtower.
-    * This was before the stun mechanic was created
-  * A [flickering animation](https://file.garden/aoOPVSeWox3TTueC/sscary/Watchtower/DeathEye.gif) that would have played after the eyeroll
+  * An idle ["searching"](https://imgur.com/a/plTzwf0) animation that would have had a random chance to play in place of the current blinking one.
+  * An ["eyeroll"](https://imgur.com/a/5UgM5pT) animation which would have played if a player tried attacking the Watchtower.
+    * This was before the stun mechanic was created.
+  * A [flickering animation](https://imgur.com/a/AH035QT) that would have played after the eyeroll.
     * During this, the Watchtower would continuously deal the player damage until they died, even if they went behind cover.
 * The carved pumpkin mechanic was inspired by a [comment](https://youtu.be/0uxUZ8iXA5Q?t=544) made by youtuber notpieter.
 
